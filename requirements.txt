@@ -1,3 +1,17 @@
-python
 langchain
 langchain-openrouter
+langchain-community
+langchain-experimental
+fastapi
+python-dotenv
+streamlit
+uvicorn
+pydantic
+httpx
+requests
+langchain-google-community
+langchain-tavily
+langgraph
+
+# for local packages
+-e .
